@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Debashis | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Hi, I'm <span>Debashis</span></h1>
+    <h2 id="typing"></h2>
+    <button onclick="scrollToSection('about')">Explore More</button>
+</header>
+
+<section id="about" class="card">
+    <h2>About Me</h2>
+    <p>
+        I am Debashis, a web development learner.
+        I am currently an intern at <b>YCSAS</b> where I learned practical web technologies.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>DOM</span>
+        <span>GitHub</span>
+    </div>
+</section>
+
+<section class="card">
+    <h2>Internship Tasks</h2>
+    <div class="task">Create GitHub Account</div>
+    <div class="task">Webpage & Push to GitHub</div>
+    <div class="task">Registration Form</div>
+    <div class="task">To-Do List</div>
+    <div class="task">Portfolio Website</div>
+</section>
+
+<section class="card">
+    <h2>Contact Me</h2>
+    <input type="email" id="email" placeholder="Enter your email">
+    <button onclick="sendMessage()">Send</button>
+    <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
